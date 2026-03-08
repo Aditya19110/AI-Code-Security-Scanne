@@ -1,0 +1,5 @@
+# Keep this directory for AI model storage
+# Models will be downloaded here automatically
+
+# Create placeholder
+*.placeholder

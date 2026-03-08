@@ -1,0 +1,78 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  font-family: Inter, system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+
+  color-scheme: light dark;
+  color: rgba(255, 255, 255, 0.87);
+  background-color: #0f172a;
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #1e293b;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #475569;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #64748b;
+}
+
+/* Code block styles */
+.code-block {
+  @apply bg-slate-900 rounded-lg p-4 overflow-x-auto;
+}
+
+/* Severity badges */
+.severity-critical {
+  @apply bg-danger-500 text-white;
+}
+
+.severity-high {
+  @apply bg-danger-600 text-white;
+}
+
+.severity-medium {
+  @apply bg-warning-500 text-white;
+}
+
+.severity-low {
+  @apply bg-warning-300 text-slate-900;
+}
+
+/* Status badges */
+.status-safe {
+  @apply bg-success-500 text-white;
+}
+
+.status-warning {
+  @apply bg-warning-500 text-white;
+}
+
+.status-critical {
+  @apply bg-danger-500 text-white;
+}
